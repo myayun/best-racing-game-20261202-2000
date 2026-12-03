@@ -1,12 +1,13 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
+// Cinder Loop GP entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// judge reads, with the vendored make.fun library. Cinder Loop GP is an original top-down circuit
+// racer: one closed circuit fills the screen, three laps against three rival cars, a chequered
+// start/finish line, eight checkpoint posts a lap, lap and position counters, a speed readout in
+// km/h, lap timing with a best lap, grass that slows you off the asphalt, and a finish table.
+// Screenshots live in screenshots/ (the first by name is the cover), real renders of the game's
+// own code from ?shot=start&seed=7, ?shot=play&seed=7 and ?shot=end&seed=7 (see shots.json).
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
